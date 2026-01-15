@@ -1,0 +1,33 @@
+<!-- main.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет-магазин</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./cart.html">Корзина</a>
+            <a href="./main.html">Каталог</a>
+        </nav>
+    </header>
+    <label for="category">Фильтр по категории:</label>
+    <select id="category">
+        <option value="0">Все</option>
+    </select>
+    <div id="products"></div>
+    <div id="pagination"></div>
+    <div id="modal">
+        <div>
+            <div id="detail"></div>
+            <button onclick="closeModal()">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
